@@ -1,5 +1,26 @@
 # EasyTier miuix
 
+> [!IMPORTANT]
+> ## 本项目已迁移到 FlTier
+>
+> 新的客户端**不再使用 Kotlin + miuix**，而是用 Flutter 重写，界面参考 [FlClash](https://github.com/chen08209/FlClash)：
+> 顶部渐隐标题栏、悬浮胶囊底栏、可拖动排序的仪表盘卡片、三级液态玻璃。
+>
+> **新仓库：[qingkong9579/fltier](https://github.com/qingkong9579/fltier)**
+> **下载：[Releases](https://github.com/qingkong9579/fltier/releases)**
+>
+> 本仓库（EasyTier miuix）保留作历史存档，不再更新。如果你在找可用的 Android 客户端，请直接用 FlTier。
+>
+> <div align="center">
+>
+> <img src="fltier-screenshots/1-dashboard-dark.png" width="200" />
+> <img src="fltier-screenshots/2-peers-dark.png" width="200" />
+> <img src="fltier-screenshots/4-settings-dark.png" width="200" />
+>
+> </div>
+
+
+
 <div align="center">
 
 <img src="app-icon.png" alt="EasyTier miuix" width="120" />
